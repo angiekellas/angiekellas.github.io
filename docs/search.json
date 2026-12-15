@@ -1,40 +1,5 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Angelina Kellas",
-    "section": "",
-    "text": "I am a master’s student at the University of British Columbia studying wildlife ecology and global change.\nMy research focuses on understanding how climate change influences the behaviour and distribution of collared pikas in the Yukon.\nI am particularly interested in wildlife conservation, alpine ecosystems, remote sensing and ecological modelling."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site\n\n1 + 1\n\n[1] 2"
-  },
-  {
-    "objectID": "index.html#about-me",
-    "href": "index.html#about-me",
-    "title": "Angelina Kellas",
-    "section": "",
-    "text": "I am a master’s student at the University of British Columbia studying wildlife ecology and global change.\nMy research focuses on understanding how climate change influences the behaviour and distribution of collared pikas in the Yukon.\nI am particularly interested in wildlife conservation, alpine ecosystems, remote sensing and ecological modelling."
-  },
-  {
-    "objectID": "index.html#research-interests",
-    "href": "index.html#research-interests",
-    "title": "Angelina Kellas",
-    "section": "Research interests",
-    "text": "Research interests\n\nWildlife ecology and conservation\nClimate change\nAlpine ecosystems\nBioacoustic monitoring\nSpecies distribution modelling"
-  },
-  {
-    "objectID": "index.html#outside-of-research",
-    "href": "index.html#outside-of-research",
-    "title": "Angelina Kellas",
-    "section": "Outside of research",
-    "text": "Outside of research\nOutside of research, I enjoy spending time in the mountains and playing music."
-  },
-  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
@@ -61,6 +26,62 @@
     "title": "Research",
     "section": "Chapter 2: Species distribution",
     "text": "Chapter 2: Species distribution\nI use species distribution models to investigate the environmental drivers of collared pika occurrence and how their distribution may change under future climate scenarios.\n\n\n\n\n\n\nNoteWhy study pikas?\n\n\n\nCollared pikas are sensitive to changing climatic conditions, making them an important species for understanding the impacts of climate change on alpine ecosystems."
+  },
+  {
+    "objectID": "projects/pika-research/index.html",
+    "href": "projects/pika-research/index.html",
+    "title": "Collared Pika Research",
+    "section": "",
+    "text": "This project investigates how climate influences collared pika behaviour and distribution across the Yukon."
+  },
+  {
+    "objectID": "projects/pika-research/index.html#project-overview",
+    "href": "projects/pika-research/index.html#project-overview",
+    "title": "Collared Pika Research",
+    "section": "",
+    "text": "This project investigates how climate influences collared pika behaviour and distribution across the Yukon."
+  },
+  {
+    "objectID": "projects/pika-research/index.html#methods",
+    "href": "projects/pika-research/index.html#methods",
+    "title": "Collared Pika Research",
+    "section": "Methods",
+    "text": "Methods\n\nAutonomous recording units\nRemote wildlife cameras\nMicroclimate monitoring\nSpecies distribution modelling"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Angelina Kellas",
+    "section": "",
+    "text": "I am a master’s student at the University of British Columbia studying wildlife ecology and global change.\nMy research focuses on understanding how climate change influences the behaviour and distribution of collared pikas in the Yukon.\nI am particularly interested in wildlife conservation, alpine ecosystems, remote sensing and ecological modelling."
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Angelina Kellas",
+    "section": "",
+    "text": "I am a master’s student at the University of British Columbia studying wildlife ecology and global change.\nMy research focuses on understanding how climate change influences the behaviour and distribution of collared pikas in the Yukon.\nI am particularly interested in wildlife conservation, alpine ecosystems, remote sensing and ecological modelling."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Angelina Kellas",
+    "section": "Research interests",
+    "text": "Research interests\n\nWildlife ecology and conservation\nClimate change\nAlpine ecosystems\nBioacoustic monitoring\nSpecies distribution modelling"
+  },
+  {
+    "objectID": "index.html#outside-of-research",
+    "href": "index.html#outside-of-research",
+    "title": "Angelina Kellas",
+    "section": "Outside of research",
+    "text": "Outside of research\nOutside of research, I enjoy spending time in the mountains and playing music."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
   },
   {
     "objectID": "experience.html",
@@ -91,20 +112,6 @@
     "text": "Technical skills\n\nR and statistical modelling\nGIS and remote sensing\nBioacoustic monitoring\nWildlife field surveys\nScientific communication"
   },
   {
-    "objectID": "projects.html",
-    "href": "projects.html",
-    "title": "Projects",
-    "section": "",
-    "text": "Explore some of my research, data analysis and scientific programming projects."
-  },
-  {
-    "objectID": "projects.html#research-and-coding-projects",
-    "href": "projects.html#research-and-coding-projects",
-    "title": "Projects",
-    "section": "",
-    "text": "Explore some of my research, data analysis and scientific programming projects."
-  },
-  {
     "objectID": "projects/penguin-app/index.html",
     "href": "projects/penguin-app/index.html",
     "title": "Palmer Penguins Explorer",
@@ -126,24 +133,17 @@
     "text": "Features\nUsers can filter penguin observations by species, island and body mass to generate interactive plots and tables.\nExplore the Shiny app"
   },
   {
-    "objectID": "projects/pika-research/index.html",
-    "href": "projects/pika-research/index.html",
-    "title": "Collared Pika Research",
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
     "section": "",
-    "text": "This project investigates how climate influences collared pika behaviour and distribution across the Yukon."
+    "text": "Explore some of my projects."
   },
   {
-    "objectID": "projects/pika-research/index.html#project-overview",
-    "href": "projects/pika-research/index.html#project-overview",
-    "title": "Collared Pika Research",
+    "objectID": "projects.html#research-and-coding-projects",
+    "href": "projects.html#research-and-coding-projects",
+    "title": "Projects",
     "section": "",
-    "text": "This project investigates how climate influences collared pika behaviour and distribution across the Yukon."
-  },
-  {
-    "objectID": "projects/pika-research/index.html#methods",
-    "href": "projects/pika-research/index.html#methods",
-    "title": "Collared Pika Research",
-    "section": "Methods",
-    "text": "Methods\n\nAutonomous recording units\nRemote wildlife cameras\nMicroclimate monitoring\nSpecies distribution modelling"
+    "text": "Explore some of my projects."
   }
 ]
