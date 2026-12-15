@@ -1,6 +1,6 @@
 # Read Me 
 
-I created this website to showcase my professional experience as a wildlife biologist and researcher, my academic background and researhc interests and projects. 
+I created this website to showcase my professional experience as a wildlife biologist and researcher, my academic background and research interests and projects. 
 
 ## About this website
 
