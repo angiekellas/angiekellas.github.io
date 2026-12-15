@@ -1,11 +1,36 @@
 ---
-title: "angiekellas.github.io"
+title: "Angelina Kellas"
+image: profile.jpg
+about:
+  template: trestles
+  image-shape: rounded
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/angiekellas
 ---
 
-This is a Quarto website.
+## About me
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am a master's student at the University of British Columbia
+studying wildlife ecology and global change.
 
-```{r}
-1 + 1
-```
+My research focuses on understanding how climate change
+influences the behaviour and distribution of collared pikas
+in the Yukon.
+
+I am particularly interested in wildlife conservation,
+alpine ecosystems, remote sensing and ecological modelling.
+
+## Research interests
+
+- Wildlife ecology and conservation
+- Climate change
+- Alpine ecosystems
+- Bioacoustic monitoring
+- Species distribution modelling
+
+## Outside of research
+
+Outside of research, I enjoy spending time in the mountains
+and playing music.

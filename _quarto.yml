@@ -1,22 +1,31 @@
 project:
   type: website
   output-dir: docs
+  resources:
+    - pika_icon.png
 
 website:
-  title: "angiekellas.github.io"
+  title: "Angelina Kellas"
+  favicon: pika_icon.png
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - href: research.qmd
+        text: Research
+      - text: Portfolio
+        menu:
+          - href: experience.qmd
+            text: Experience
+          - href: projects.qmd
+            text: Projects
+    right:
+      - icon: github
+        href: https://github.com/angiekellas
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: minty
     css: styles.css
     toc: true
-
-
 

@@ -1,0 +1,33 @@
+---
+title: "Research"
+---
+
+## Collared pikas and climate change
+
+My master's research investigates how changing climatic
+conditions influence the behaviour and distribution of
+collared pikas in the Yukon, Canada.
+
+## Chapter 1: Behaviour
+
+I use autonomous recording units, remote cameras and
+microclimate sensors to investigate how temperature
+influences pika vocalizations and haypile visits.
+
+## Chapter 2: Species distribution
+
+I use species distribution models to investigate the
+environmental drivers of collared pika occurrence
+and how their distribution may change under future
+climate scenarios.
+
+::: {.callout-note}
+## Why study pikas?
+
+Collared pikas are sensitive to changing climatic
+conditions, making them an important species for
+understanding the impacts of climate change on
+alpine ecosystems.
+:::
+
+---

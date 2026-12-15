@@ -1,0 +1,34 @@
+---
+title: "Experience"
+---
+
+## Education
+
+| Degree | Institution | Year |
+|:-------|:------------|:-----|
+| MSc, Forest and Conservation Sciences | UBC | 2024–Present |
+| BSc, Natural Resource Conservation | UBC | 2024 |
+
+: Education and academic qualifications. {#tbl-education}
+
+## Professional experience
+
+### Parks Canada
+
+Ecological integrity monitoring, wildlife surveys,
+bioacoustic monitoring and camera trap surveys.
+
+### Teaching assistant
+
+Supporting undergraduate students in wildlife ecology,
+plant biology and field-based conservation courses.
+
+## Technical skills
+
+- R and statistical modelling
+- GIS and remote sensing
+- Bioacoustic monitoring
+- Wildlife field surveys
+- Scientific communication
+
+---
