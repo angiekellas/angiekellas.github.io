@@ -1,0 +1,20 @@
+---
+title: "Collared Pika Research"
+description: "Investigating the impacts of climate change on alpine wildlife in the Yukon."
+date: "2026-12-01"
+categories: [Research, Wildlife Ecology]
+image: pika.jpg
+---
+
+## Project overview
+
+This project investigates how climate influences
+collared pika behaviour and distribution across
+the Yukon.
+
+## Methods
+
+- Autonomous recording units
+- Remote wildlife cameras
+- Microclimate monitoring
+- Species distribution modelling

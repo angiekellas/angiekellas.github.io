@@ -1,0 +1,20 @@
+---
+title: "Palmer Penguins Explorer"
+description: "An interactive R Shiny application for exploring penguin data."
+date: "2026-11-24"
+categories: [R, Shiny, Data Visualization]
+image: penguins.jpg
+---
+
+## Project overview
+
+This interactive Shiny application was developed
+for STAT 545 to explore the Palmer Penguins dataset.
+
+## Features
+
+Users can filter penguin observations by species,
+island and body mass to generate interactive plots
+and tables.
+
+[Explore the Shiny app](https://angiekellas.shinyapps.io/assignmentb3-angelina-kellas/)

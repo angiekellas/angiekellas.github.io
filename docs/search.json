@@ -89,5 +89,61 @@
     "title": "Experience",
     "section": "Technical skills",
     "text": "Technical skills\n\nR and statistical modelling\nGIS and remote sensing\nBioacoustic monitoring\nWildlife field surveys\nScientific communication"
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "Explore some of my research, data analysis and scientific programming projects."
+  },
+  {
+    "objectID": "projects.html#research-and-coding-projects",
+    "href": "projects.html#research-and-coding-projects",
+    "title": "Projects",
+    "section": "",
+    "text": "Explore some of my research, data analysis and scientific programming projects."
+  },
+  {
+    "objectID": "projects/penguin-app/index.html",
+    "href": "projects/penguin-app/index.html",
+    "title": "Palmer Penguins Explorer",
+    "section": "",
+    "text": "This interactive Shiny application was developed for STAT 545 to explore the Palmer Penguins dataset."
+  },
+  {
+    "objectID": "projects/penguin-app/index.html#project-overview",
+    "href": "projects/penguin-app/index.html#project-overview",
+    "title": "Palmer Penguins Explorer",
+    "section": "",
+    "text": "This interactive Shiny application was developed for STAT 545 to explore the Palmer Penguins dataset."
+  },
+  {
+    "objectID": "projects/penguin-app/index.html#features",
+    "href": "projects/penguin-app/index.html#features",
+    "title": "Palmer Penguins Explorer",
+    "section": "Features",
+    "text": "Features\nUsers can filter penguin observations by species, island and body mass to generate interactive plots and tables.\nExplore the Shiny app"
+  },
+  {
+    "objectID": "projects/pika-research/index.html",
+    "href": "projects/pika-research/index.html",
+    "title": "Collared Pika Research",
+    "section": "",
+    "text": "This project investigates how climate influences collared pika behaviour and distribution across the Yukon."
+  },
+  {
+    "objectID": "projects/pika-research/index.html#project-overview",
+    "href": "projects/pika-research/index.html#project-overview",
+    "title": "Collared Pika Research",
+    "section": "",
+    "text": "This project investigates how climate influences collared pika behaviour and distribution across the Yukon."
+  },
+  {
+    "objectID": "projects/pika-research/index.html#methods",
+    "href": "projects/pika-research/index.html#methods",
+    "title": "Collared Pika Research",
+    "section": "Methods",
+    "text": "Methods\n\nAutonomous recording units\nRemote wildlife cameras\nMicroclimate monitoring\nSpecies distribution modelling"
   }
 ]

@@ -1,0 +1,14 @@
+---
+title: "Projects"
+listing:
+  contents: projects
+  type: grid
+  sort: "date desc"
+  fields: [image, title, description, date, categories]
+---
+
+## Research and coding projects
+
+Explore some of my projects.
+
+---
